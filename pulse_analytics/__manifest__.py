@@ -27,7 +27,7 @@ requires. See the module's README for what that trades away and how to work
 around it if you need to.
 
 You need a Pulse Analytics account with a site registered for the same
-domain. The free plan covers one site and 10,000 events a month, and you do
+domain. The free plan covers 5 sites and 10,000 events a month, and you do
 not need a card.
 """,
     'author': "Ciphera BV",
