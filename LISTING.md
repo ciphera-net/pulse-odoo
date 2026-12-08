@@ -63,7 +63,7 @@ Pulse counts pageviews, referrers, countries, devices, time on page and scroll d
 
 **You need**
 
-Odoo 20.0 or 19.0 with the Website app, and a Pulse Analytics account with a site registered for the same domain. The free plan covers one site and 10,000 events a month, and you do not need a card. Every plan has every feature. Business starts at €9 a month with VAT.
+Odoo 20.0 or 19.0 with the Website app, and a Pulse Analytics account with a site registered for the same domain. The free plan covers 5 sites and 10,000 events a month, and you do not need a card. Every plan has every feature. Business starts at €9 a month with VAT.
 
 **What this module does not do, by design**
 
