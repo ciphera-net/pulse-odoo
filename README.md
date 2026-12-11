@@ -37,6 +37,25 @@ case).
 The module has no settings, and that is deliberate. See "Why no settings"
 below.
 
+## Pulse Community Edition
+
+If you run Pulse Community Edition on your own server, do not install this
+module. It always loads the script from Pulse Cloud, and it has no setting to
+change that. Add the tag yourself instead:
+
+1. In your Pulse server, open the site's settings and copy the tracking tag
+   shown there.
+2. In Odoo, open your website and click **Edit**. In the **Theme** tab, under
+   **Advanced**, click **&lt;head&gt; and &lt;/body&gt;** next to **Code Injection**.
+3. Paste the tag into the first box, the code added into the `<head>` of every
+   page, and click **Save**.
+
+In developer mode the same field is also under **Website**, **Configuration**,
+**Websites**: open the website, then the **Custom Code** tab, field
+**Custom &lt;head&gt; code**. This is where the field sits in Odoo 20.0 and 19.0.
+If your website blocks third-party domains until visitors accept cookies, keep
+your Pulse server's domain off that list.
+
 ## Three things worth knowing
 
 **What lands in your pages is the tag, built from the same XML anchor that
@@ -114,7 +133,7 @@ We looked at two things and did not do them, for these reasons:
   would silently change nothing from what the module does today. If you need a
   specific domain pinned (a staging deployment, a site that answers on several
   hostnames), skip this module and paste the full tag by hand into Odoo's own
-  **Website → Configuration → Settings → SEO → Custom Code → Header** field.
+  Code Injection field (see "Pulse Community Edition" above for where it is).
   That field already exists, needs no module, and takes the exact tag with
   whatever attributes you want on it.
 - **A custom API origin.** The same reasoning applies here. If you need one,
