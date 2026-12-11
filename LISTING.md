@@ -67,7 +67,13 @@ Odoo 20.0 or 19.0 with the Website app, and a Pulse Analytics account with a sit
 
 **What this module does not do, by design**
 
-This module has no settings screen. It is written entirely in XML, with no Python beyond the one empty file every Odoo module requires. If you need to pin a specific domain, add the interaction-events script, or route events through a custom API origin, paste the full tag into Odoo's own **Website → Configuration → Settings → SEO → Custom Code → Header** field instead. This module's README explains how and why.
+This module has no settings screen. It is written entirely in XML, with no Python beyond the one empty file every Odoo module requires. If you need to pin a specific domain, add the interaction-events script, or route events through a custom API origin, paste the full tag into Odoo's own Code Injection field instead (in the website editor: **Theme**, **Advanced**, **Code Injection**). This module's README explains how and why.
+
+**Pulse Community Edition**
+
+If you run Pulse Community Edition on your own server, do not install this module. It always loads the script from Pulse Cloud, and it has no setting to change that. Add the tag yourself instead. In your Pulse server, open the site's settings and copy the tracking tag shown there. In Odoo, open your website and click Edit. In the Theme tab, under Advanced, click "<head> and </body>" next to Code Injection. Paste the tag into the first box, the code added into the <head> of every page, and click Save.
+
+In developer mode the same field is also under Website, Configuration, Websites: open the website, then the Custom Code tab. If your website blocks third-party domains until visitors accept cookies, keep your Pulse server's domain off that list.
 
 Pulse Analytics is built by Ciphera, a company in Belgium. Data is hosted in Switzerland.
 
